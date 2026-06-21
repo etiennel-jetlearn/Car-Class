@@ -1,0 +1,21 @@
+
+class Car():
+    brandname = ""
+    speed = ""
+    color = ""
+
+    def __init__(self):
+        print(" A vehicle allowing you to move across great distances")
+        self.brandname = input("Please name your car brand: ")
+        self.speed = int(input("Please enter your max speed: "))
+        self.color = input("Please state the color of your car: ")  
+    def accelerate(self):
+        self.speed = self.speed + 10
+    def deccelerate(self):
+        self.speed = self.speed - 10
+
+
+obj = Car()
+
+
+    
